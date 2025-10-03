@@ -1,0 +1,814 @@
+{
+  "head-text": [
+    { "id": 1, "name": "  باشگاه مشتریان" },
+    { "id": 2, "name": " بلاگ" },
+    { "id": 3, "name": "ارتباط ما" },
+    { "id": 4, "name": " درباره ما" }
+  ],
+  "desktopmenu": [
+    { "id": 1, "name": "خانه", "link": "#", "dropdown": [] },
+    {
+      "id": 2,
+      "name": "لوازم جانبی موبایل و کامپیوتر",
+      "link": "#",
+      "dropdown": [
+        { "id": 21, "name": " ماوس و کیبورد و پدموس" },
+        { "id": 22, "name": " اسپیکر" },
+        {
+          "id": 23,
+          "name": "  تجهیزات ذخیره سازی",
+          "dropdowndown": [
+            { "id": 231, "name": "فلش مموری" },
+            { "id": 232, "name": "  کارت حافظه" },
+            { "id": 233, "name": "هارد اکسترنال" }
+          ]
+        },
+        { "id": 24, "name": " هولدر و نگهدارنده" },
+        {
+          "id": 25,
+          "name": "  کابل شارژ",
+          "dropdowndown": [
+            { "id": 251, "name": "کابل شارژ میکرو یو اس بی" },
+            { "id": 252, "name": "   کابل شارژ تایپ سی" },
+            { "id": 253, "name": " کابل شارژ لایتنینگ" },
+            { "id": 254, "name": "کابل شارژ دو سر تایپ سی" },
+            { "id": 255, "name": "  کابل شارژ تایپ سی به لایتنینگ" },
+            { "id": 256, "name": "  کابل شارژ سه کاره" },
+            { "id": 257, "name": "   کابل شارژ سامسونگ" },
+            { "id": 258, "name": "  کابل شارژ آیفون" }
+          ]
+        },
+        {
+          "id": 26,
+          "name": "   آداپتور و شارژر",
+          "dropdowndown": [
+            { "id": 261, "name": "شارژر دیواری" },
+            { "id": 262, "name": "  شارژر وایرلس" },
+            { "id": 263, "name": "شارژر رومیزی" },
+            { "id": 264, "name": "شارژر فندکی" },
+            { "id": 265, "name": "  شارژر سامسونگ" },
+            { "id": 266, "name": "شارژر آیفون" }
+          ]
+        },
+        {
+          "id": 27,
+          "name": "    هندزفری و هدست، میکروفون",
+          "dropdowndown": [
+            { "id": 271, "name": " میکروفون" },
+            { "id": 272, "name": "   هندزفری سیم دار" },
+            { "id": 273, "name": " هدست سیم دار" },
+            { "id": 274, "name": "   هدفون بلوتوث" },
+            { "id": 275, "name": "    هندزفری بلوتوث دو گوش" },
+            { "id": 276, "name": " هندزفری بلوتوث دورگردنی" }
+          ]
+        },
+        { "id": 28, "name": "  پاوربانک و جامپ استارتر" },
+        { "id": 29, "name": " دسته بازی و خنک کننده موبایل" },
+        { "id": 210, "name": "   انواع تبدیل برق" },
+        { "id": 211, "name": "  کابل و دانگل انتقال تصویر" }
+      ]
+    },
+    {
+      "id": 3,
+      "name": "کابل - مبدل - رابط",
+      "link": "#",
+      "dropdown": [
+        { "id": 3.1, "name": "   کابل HDMI " },
+        { "id": 3.2, "name": " کابل پرینتر " },
+        { "id": 3.3, "name": " کابل هارد اکسترنال " },
+        { "id": 3.4, "name": " انواع رابط و تبدیل " },
+        { "id": 3.5, "name": "کابل AUX  " },
+        { "id": 3.6, "name": "    کابل 2 به 1 صدا " },
+        { "id": 3.7, "name": "  کابل اپتیکال " },
+        { "id": 3.8, "name": "   کابل و فیش OTG" }
+      ]
+    },
+    {
+      "id": 4,
+      "name": "لوازم تولید محتوا",
+      "link": "#",
+      "dropdown": [
+        { "id": 4.1, "name": "   میکروفون" },
+        { "id": 4.2, "name": "  رینگ لایت و پایه" }
+      ]
+    },
+    {
+      "id": 5,
+      "name": "لوازم شبکه",
+      "link": "#",
+      "dropdown": [
+        { "id": 5.1, "name": "  مودم - روتر  " },
+        { "id": 5.2, "name": "    هاب شبکه " },
+        { "id": 5.2, "name": "  مودم همراه" },
+        { "id": 5.4, "name": "   لوازم جانبی" }
+      ]
+    },
+    {
+      "id": 6,
+      "name": "کنسول بازی و لوازم جانبی",
+      "link": "#",
+      "dropdown": [
+        { "id": 6.1, "name": "  کیف " },
+        { "id": 6.2, "name": "    کنسول " },
+        { "id": 6.3, "name": "  موس و کیبورد" },
+        { "id": 6.4, "name": "   دسته بازی" },
+        { "id": 6.3, "name": "  هندزفری و هدست" }
+      ]
+    },
+    {
+      "id": 7,
+      "name": "لوازم خانگی و شخصی",
+      "link": "#",
+      "dropdown": [
+        { "id": 71, "name": "   انواع گجت های جذاب " },
+        {
+          "id": 72,
+          "name": "    باتری و شارژر",
+          "dropdowndown": [
+            { "id": 721, "name": "باتری آلکالاین" },
+            { "id": 722, "name": "    باتری ساده" },
+            { "id": 723, "name": " باتری شارژی" },
+            { "id": 724, "name": " شارژر باتری" },
+            { "id": 725, "name": "  باتری سکه ای" }
+          ]
+        },
+        { "id": 73, "name": " اندروید باکس و گیرنده دیجیتال  " },
+        { "id": 74, "name": " آنتن رومیزی  " },
+        { "id": 75, "name": "  مچ بند و ساعت هوشمند  " },
+        { "id": 76, "name": "  محصولات کمبو  " },
+        { "id": 77, "name": "  رابط برق و USB  " },
+        { "id": 78, "name": "   اف ام پلیر " }
+      ]
+    },
+    {
+      "id": 8,
+      "name": "برند‌ها",
+      "link": "#",
+      "brands": [
+        { "fa": "هایلو", "en": "Haylou" },
+        { "fa": "دای هارد", "en": "Die Hard" },
+        { "fa": "اسکال کندی", "en": "SkullCandy" },
+        { "fa": "اپل", "en": "Apple" },
+        { "fa": "کملیون", "en": "Camelion" },
+        { "fa": "کلومن پلاس", "en": "Koluman Plus" },
+        { "fa": "یسیدو", "en": "yesido" },
+        { "fa": "نزتک", "en": "Naztech" },
+        { "fa": "پرووان", "en": "ProOne" },
+        { "fa": "ال دی نیو", "en": "Ldnio" },
+        { "fa": "دوراسل", "en": "Duracell" },
+        { "fa": "سومو", "en": "Somo" },
+        { "fa": "بیسوس", "en": "Baseus" },
+        { "fa": "بویا", "en": "Boya" },
+        { "fa": "مک دودو", "en": "Mcdodo" },
+        { "fa": "پاورولوژی", "en": "Powerology" },
+        { "fa": "راوپاور", "en": "Ravpower" },
+        { "fa": "آکی", "en": "Aukey" },
+        { "fa": "انکر", "en": "Anker" },
+        { "fa": "آینوبن", "en": "inoben" },
+        { "fa": "مومکس", "en": "Momax" },
+        { "fa": "وسترن دیجیتال", "en": "Western Digital" },
+        { "fa": "شیائومی", "en": "Xiaomi" },
+        { "fa": "پاناسونیک", "en": "Panasonic" },
+        { "fa": "نیکین", "en": "Neekin" },
+        { "fa": "پایونیر", "en": "pioneer" },
+        { "fa": "جی پی", "en": "GP" },
+        { "fa": "ای فورتک", "en": "A4tech" },
+        { "fa": "وان مور", "en": "1more" },
+        { "fa": "مکسل", "en": "Maxell" }
+      ]
+    }
+  ],
+  "mobilemenu-text": [
+    { "id": 1, "name": "   خانه" },
+    { "id": 2, "name": "  درباره ما" },
+    { "id": 3, "name": "تماس با ما" },
+    { "id": 4, "name": "بلاگ" }
+  ],
+  "mobilemenu-colaps": [
+    {
+      "id": 2,
+      "name": "لوازم جانبی موبایل و کامپیوتر",
+      "link": "#",
+      "dropdown": [
+        { "id": 2121, "name": "  همه موارد این دسته" },
+        { "id": 21, "name": " ماوس و کیبورد و پدموس" },
+        { "id": 22, "name": " اسپیکر" },
+        {
+          "id": 23,
+          "name": "  تجهیزات ذخیره سازی",
+          "dropdowndown": [
+            { "id": 212121, "name": "  همه موارد این دسته" },
+            { "id": 231, "name": "فلش مموری" },
+            { "id": 232, "name": "  کارت حافظه" },
+            { "id": 233, "name": "هارد اکسترنال" }
+          ]
+        },
+        { "id": 24, "name": " هولدر و نگهدارنده" },
+        {
+          "id": 25,
+          "name": "  کابل شارژ",
+          "dropdowndown": [
+            { "id": 252525, "name": "  همه موارد این دسته" },
+            { "id": 251, "name": "کابل شارژ میکرو یو اس بی" },
+            { "id": 252, "name": "   کابل شارژ تایپ سی" },
+            { "id": 253, "name": " کابل شارژ لایتنینگ" },
+            { "id": 254, "name": "کابل شارژ دو سر تایپ سی" },
+            { "id": 255, "name": "  کابل شارژ تایپ سی به لایتنینگ" },
+            { "id": 256, "name": "  کابل شارژ سه کاره" },
+            { "id": 257, "name": "   کابل شارژ سامسونگ" },
+            { "id": 258, "name": "  کابل شارژ آیفون" }
+          ]
+        },
+        {
+          "id": 26,
+          "name": "   آداپتور و شارژر",
+          "dropdowndown": [
+            { "id": 262626, "name": "  همه موارد این دسته" },
+            { "id": 261, "name": "شارژر دیواری" },
+            { "id": 262, "name": "  شارژر وایرلس" },
+            { "id": 263, "name": "شارژر رومیزی" },
+            { "id": 264, "name": "شارژر فندکی" },
+            { "id": 265, "name": "  شارژر سامسونگ" },
+            { "id": 266, "name": "شارژر آیفون" }
+          ]
+        },
+        {
+          "id": 27,
+          "name": "    هندزفری و هدست، میکروفون",
+          "dropdowndown": [
+            { "id": 272727, "name": "  همه موارد این دسته" },
+            { "id": 271, "name": " میکروفون" },
+            { "id": 272, "name": "   هندزفری سیم دار" },
+            { "id": 273, "name": " هدست سیم دار" },
+            { "id": 274, "name": "   هدفون بلوتوث" },
+            { "id": 275, "name": "    هندزفری بلوتوث دو گوش" },
+            { "id": 276, "name": " هندزفری بلوتوث دورگردنی" }
+          ]
+        },
+        { "id": 28, "name": "  پاوربانک و جامپ استارتر" },
+        { "id": 29, "name": " دسته بازی و خنک کننده موبایل" },
+        { "id": 210, "name": "   انواع تبدیل برق" },
+        { "id": 211, "name": "  کابل و دانگل انتقال تصویر" }
+      ]
+    },
+    {
+      "id": 3,
+      "name": "کابل - مبدل - رابط",
+      "link": "#",
+      "dropdown": [
+        { "id": 3131, "name": "  همه موارد این دسته" },
+        { "id": 3.1, "name": "   کابل HDMI " },
+        { "id": 3.2, "name": " کابل پرینتر " },
+        { "id": 3.3, "name": " کابل هارد اکسترنال " },
+        { "id": 3.4, "name": " انواع رابط و تبدیل " },
+        { "id": 3.5, "name": "کابل AUX  " },
+        { "id": 3.6, "name": "    کابل 2 به 1 صدا " },
+        { "id": 3.7, "name": "  کابل اپتیکال " },
+        { "id": 3.8, "name": "   کابل و فیش OTG" }
+      ]
+    },
+    {
+      "id": 4,
+      "name": "لوازم تولید محتوا",
+      "link": "#",
+      "dropdown": [
+        { "id": 4141, "name": "  همه موارد این دسته" },
+        { "id": 4.1, "name": "   میکروفون" },
+        { "id": 4.2, "name": "  رینگ لایت و پایه" }
+      ]
+    },
+    {
+      "id": 5,
+      "name": "لوازم شبکه",
+      "link": "#",
+      "dropdown": [
+        { "id": 5151, "name": "  همه موارد این دسته" },
+        { "id": 5.1, "name": "  مودم - روتر  " },
+        { "id": 5.2, "name": "    هاب شبکه " },
+        { "id": 5.2, "name": "  مودم همراه" },
+        { "id": 5.4, "name": "   لوازم جانبی" }
+      ]
+    },
+    {
+      "id": 6,
+      "name": "کنسول بازی و لوازم جانبی",
+      "link": "#",
+      "dropdown": [
+        { "id": 6161, "name": "  همه موارد این دسته" },
+        { "id": 6.1, "name": "  کیف " },
+        { "id": 6.2, "name": "    کنسول " },
+        { "id": 6.3, "name": "  موس و کیبورد" },
+        { "id": 6.4, "name": "   دسته بازی" },
+        { "id": 6.3, "name": "  هندزفری و هدست" }
+      ]
+    },
+    {
+      "id": 7,
+      "name": "لوازم خانگی و شخصی",
+      "link": "#",
+      "dropdown": [
+        { "id": 7171, "name": "  همه موارد این دسته" },
+        { "id": 71, "name": "   انواع گجت های جذاب " },
+        {
+          "id": 72,
+          "name": "    باتری و شارژر",
+          "dropdowndown": [
+            { "id": 727272, "name": "  همه موارد این دسته" },
+            { "id": 721, "name": "باتری آلکالاین" },
+            { "id": 722, "name": "    باتری ساده" },
+            { "id": 723, "name": " باتری شارژی" },
+            { "id": 724, "name": " شارژر باتری" },
+            { "id": 725, "name": "  باتری سکه ای" }
+          ]
+        },
+        { "id": 73, "name": " اندروید باکس و گیرنده دیجیتال  " },
+        { "id": 74, "name": " آنتن رومیزی  " },
+        { "id": 75, "name": "  مچ بند و ساعت هوشمند  " },
+        { "id": 76, "name": "  محصولات کمبو  " },
+        { "id": 77, "name": "  رابط برق و USB  " },
+        { "id": 78, "name": "   اف ام پلیر " }
+      ]
+    },
+    {
+      "id": 8,
+      "name": "برند‌ها",
+      "link": "#"
+    }
+  ],
+  "slider": [
+    {
+      "id": 1,
+      "img": "https://www.dastresi.com/upload/filemanager/2023/12/24/banner-dastresi-1%20(1).png",
+      "alt": "test"
+    },
+    {
+      "id": 2,
+      "img": "https://www.dastresi.com/upload/filemanager/2023/12/24/banner-dastresi-2-min.png",
+      "alt": "test"
+    },
+    {
+      "id": 3,
+      "img": "https://www.dastresi.com/upload/filemanager/2023/12/24/banner-dastresi-4-min.png",
+      "alt": "test"
+    }
+  ],
+  "card": [
+    {
+      "id": 1,
+      "img": "https://www.dastresi.com/upload/filemanager/2025/08/23/ANKER-2697-11.jpg",
+      "text": " شارژر دیواری 140 واتی گان با کابل دوسر تایپ سی 1.5 متری  انکر مدل Anker A2697",
+      "number": "6,900,000",
+      "count": " 1,400,000 تومان تخفیف",
+      "price": " 5,500,000",
+      "toman": "تومان"
+    },
+    {
+      "id": 2,
+      "img": "https://www.dastresi.com/upload/filemanager/2025/08/10/MCDODO-780-11.jpg",
+      "text": " پاوربانک 5000 میلی آمپر با سوکت تایپ سی به همراه کابل متصل تایپ سی FreeKit مک دودو مدل Mcdodo MC-776",
+      "number": " 1,690,000",
+      "count": "200,000 تومان تخفیف",
+      "price": "  1,490,000",
+      "toman": " تومان"
+    }
+  ],
+  "card2": [
+    {
+      "id": 3,
+      "img": "https://www.dastresi.com/upload/filemanager/2025/08/07/anker-a3878-11.jpg",
+      "text": "هندزفری بلوتوثی ورزشی SoundCore V40i انکر مدل Anker A3878",
+      "number": "  6,250,000",
+      "count": "360,000 تومان تخفیف",
+      "price": "  5,500,000",
+      "toman": " تومان"
+    },
+    {
+      "id": 4,
+      "img": "https://www.dastresi.com/upload/filemanager/2025/06/26/ANKER1695-22.jpg",
+      "text": "پاوربانک 25000 میلی آمپری 165 واتی انکر مدل Anker A1695 ",
+      "number": " 8,300,000",
+      "count": "1,500,000  تومان تخفیف ",
+      "price": "6,800,000",
+      "toman": " تومان"
+    },
+    {
+      "id": 5,
+      "img": "https://www.dastresi.com/upload/filemanager/2023/11/29/PowerologyPHDMRABK-1.jpg",
+      "text": " فرستنده HDMI بی سیم پاورولوژی مدل Powerlogy Phdmrabk ",
+      "number": "5,197,000",
+      "count": "200,000 تومان تخفیف",
+      "price": "4,997,000",
+      "toman": " تومان"
+    }
+  ],
+  "slider2": [
+    {
+      "id": 1,
+      "img": "https://www.dastresi.com/upload/filemanager/2023/04/20/cable.png",
+      "alt": "test"
+    },
+    {
+      "id": 2,
+      "img": "https://www.dastresi.com/upload/filemanager/2023/04/20/gaming.png",
+      "alt": "test"
+    },
+    {
+      "id": 3,
+      "img": "https://www.dastresi.com/upload/filemanager/2023/04/20/battery.png",
+      "alt": "test"
+    },
+    {
+      "id": 4,
+      "img": "https://www.dastresi.com/upload/filemanager/2023/04/20/mobadel%20o%20rabet.png",
+      "alt": "test"
+    },
+    {
+      "id": 5,
+      "img": "https://www.dastresi.com/upload/filemanager/2023/04/20/Holder%20Negahdarande.png",
+      "alt": "test"
+    },
+    {
+      "id": 6,
+      "img": "https://www.dastresi.com/upload/filemanager/2023/04/20/handsfree.png",
+      "alt": "test"
+    },
+    {
+      "id": 7,
+      "img": "https://www.dastresi.com/upload/filemanager/2023/04/20/powerbank.png",
+      "alt": "test"
+    },
+    {
+      "id": 8,
+      "img": "https://www.dastresi.com/upload/filemanager/2023/04/20/adaptor.png",
+      "alt": "test"
+    }
+  ],
+  "slider2-mobile": [
+    {
+      "id": 1,
+      "img": "https://www.dastresi.com/upload/filemanager/2023/04/20/cable.png",
+      "alt": "test"
+    },
+    {
+      "id": 2,
+      "img": "https://www.dastresi.com/upload/filemanager/2023/04/20/gaming.png",
+      "alt": "test"
+    },
+    {
+      "id": 3,
+      "img": "https://www.dastresi.com/upload/filemanager/2023/04/20/battery.png",
+      "alt": "test"
+    },
+    {
+      "id": 4,
+      "img": "https://www.dastresi.com/upload/filemanager/2023/04/20/mobadel%20o%20rabet.png",
+      "alt": "test"
+    },
+    {
+      "id": 5,
+      "img": "https://www.dastresi.com/upload/filemanager/2023/04/20/Holder%20Negahdarande.png",
+      "alt": "test"
+    },
+    {
+      "id": 6,
+      "img": "https://www.dastresi.com/upload/filemanager/2023/04/20/handsfree.png",
+      "alt": "test"
+    },
+    {
+      "id": 7,
+      "img": "https://www.dastresi.com/upload/filemanager/2023/04/20/powerbank.png",
+      "alt": "test"
+    },
+    {
+      "id": 8,
+      "img": "https://www.dastresi.com/upload/filemanager/2023/04/20/adaptor.png",
+      "alt": "test"
+    }
+  ],
+  "slider3": [
+    {
+      "id": 1,
+      "img": "https://www.dastresi.com/upload/filemanager/2025/04/17/POWEROLOGY-PPCHA77-11.jpg",
+      "alt": "test",
+      "Category": "پاوربانک و جامپ استارتر",
+      "titele": "پاوربانک وایرلس شارژ سولار 27000 م...",
+      "discount": "3,900,000",
+      "price": "3,685,000"
+    },
+    {
+      "id": 2,
+      "img": "https://www.dastresi.com/upload/filemanager/2025/04/16/MASSAGE-BALL-11.jpg",
+      "alt": "test",
+      "Category": "انواع گجت های جذاب",
+      "titele": "ماساژور توپی گرین مدل Green Lion G...",
+      "available": "ناموجود"
+    },
+    {
+      "id": 3,
+      "img": "https://www.dastresi.com/upload/filemanager/2025/04/16/juser-green7-11.jpg",
+      "alt": "test",
+      "Category": "لوازم خانگی و شخصی",
+      "titele": "جویسر 600 میلی لیتر گرین مدل Green...",
+      "price": "2,390,000"
+    },
+    {
+      "id": 4,
+      "img": "https://www.dastresi.com/upload/filemanager/2025/04/12/POMP-GREEN-11.jpg",
+      "alt": "test",
+      "Category": "انواع گجت های جذاب",
+      "titele": "پمپ باد گرین INFLATOR مدل Green Li...",
+      "available": "ناموجود"
+    },
+    {
+      "id": 5,
+      "img": "https://www.dastresi.com/upload/filemanager/2025/04/10/SE3338-11.jpg",
+      "alt": "test",
+      "Category": "رابط برق و USB",
+      "titele": "رابط برق USB دار 65 واتی الدینیو م...",
+      "price": "1,947,000"
+    },
+    {
+      "id": 6,
+      "img": "https://www.dastresi.com/upload/filemanager/2025/04/05/Q4010-11.jpg",
+      "alt": "test",
+      "Category": "شارژر رومیزی",
+      "titele": "شارژر رومیزی 140 واتی الدینیو مدل ... ",
+      "price": "2,295,000"
+    },
+    {
+      "id": 7,
+      "img": "https://www.dastresi.com/upload/filemanager/2025/01/15/JETFAN-11.jpg",
+      "alt": "test",
+      "Category": "انواع گجت های جذاب",
+      "titele": "جت فن 150 واتی گرین مدل Green Lion...",
+      "available": "ناموجود"
+    },
+    {
+      "id": 8,
+      "img": "https://www.dastresi.com/upload/filemanager/2025/01/13/ORAIMO725-11.jpg",
+      "alt": "test",
+      "Category": "پاوربانک و جامپ استارتر",
+      "titele": "پاوربانک 27600 میلی آمپر 130 واتی ...",
+      "discount": "6,120,000 ",
+      "price": "5,980,000 "
+    },
+    {
+      "id": 9,
+      "img": "https://www.dastresi.com/upload/filemanager/2025/01/12/ANKER2348-11.jpg",
+      "alt": "test",
+      "Category": "شارژر دیواری",
+      "titele": "شارژر دیواری 20 واتی به همراه کابل...",
+      "price": "950,000"
+    },
+    {
+      "id": 10,
+      "img": "https://www.dastresi.com/upload/filemanager/2025/01/11/50GREEN-11.jpg",
+      "alt": "test",
+      "Category": "پاوربانک و جامپ استارتر",
+      "titele": "پاوربانک 50000 میلی آمپر 22.5 واتی...",
+      "available": "ناموجود"
+    },
+    {
+      "id": 11,
+      "img": "https://www.dastresi.com/upload/filemanager/2025/01/11/MCDODO-2010-11.jpg",
+      "alt": "test",
+      "Category": "کابل شارژ  تایپ سی به لایتنینگ",
+      "titele": " کابل شارژ مگنتی تایپ سی به لایتنین... ",
+      "discount": "580,000 ",
+      "price": "550,000"
+    }
+  ],
+  "why": [
+    {
+      "id": 1,
+      "img": "https://www.dastresi.com/images/icons/icon2.png",
+      "titele": " مشاوره تخصصی برای خرید محصول",
+      "p": "برای خرید هر محصول با تیم دسترسی در ارتباط باشید تا بهترینانتخاب رو انجام دهید."
+    },
+    {
+      "id": 2,
+      "img": "https://www.dastresi.com/images/icons/icon1.png",
+      "titele": " قیمت مناسب با بالاترین کیفیت",
+      "p": "گروه دسترسی در تلاش است که  کالای با کیفیت را با مناسب‌ترین قیمت به دست شما برساند."
+    },
+    {
+      "id": 3,
+      "img": "https://www.dastresi.com/images/icons/icon3.png",
+      "titele": " ارسال سریع",
+      "p": "ارسال از طریق تیپاکس، پست پیشتاز و پیک موتوری (ویژه تهران) صورت می گیرد."
+    },
+    {
+      "id": 4,
+      "img": "https://www.dastresi.com/images/icons/icon4.png",
+      "titele": " امکان خرید حضوری",
+      "p": "مشتری گرامی جهت خرید حضوری می‌توانید به آدرس مندرج در پایین سایت مراجعه نمایید."
+    }
+  ],
+  "slider4": [
+    {
+      "id": 1,
+      "img": "https://www.dastresi.com/upload/filemanager/2025/04/13/JUMP-GREEN-11.jpg",
+      "alt": "test",
+      "Category": "انواع گجت های جذاب",
+      "titele": " جامپ استاتر و پمپ باد گرین مدل Gre... ",
+      "discount": " 9,400,000  ",
+      "price": "7,400,000  "
+    },
+    {
+      "id": 2,
+      "img": "https://www.dastresi.com/upload/filemanager/2025/04/12/POMP-GREEN-11.jpg",
+      "alt": "test",
+      "Category": "انواع گجت های جذاب",
+      "titele": "پمپ باد گرین INFLATOR مدل Green Li...",
+      "available": "ناموجود"
+    },
+    {
+      "id": 3,
+      "img": "https://www.dastresi.com/upload/filemanager/2025/03/03/MCDODO-4100-11.jpg",
+      "alt": "test",
+      "Category": "شارژر دیواری",
+      "titele": " شارژر دیواری 67 واتی گان با کابل ت...",
+      "discount": "2,352,000 ",
+      "price": " 1,997,000 "
+    },
+    {
+      "id": 4,
+      "img": "https://www.dastresi.com/upload/filemanager/2025/02/13/HADRON-25W-22.jpg",
+      "alt": "test",
+      "Category": "شارژر دیواری",
+      "titele": "شارژر دیواری 25 وات هادرون مدل Had...",
+      "discount": "695,000   ",
+      "price": "  665,000  "
+    },
+    {
+      "id": 5,
+      "img": "https://www.dastresi.com/upload/filemanager/2024/10/23/battrey-xiaomi-NIM-1161.jpg",
+      "alt": "test",
+      "Category": "باتری آلکالاین",
+      "titele": "باتری نیم قلم 10 تایی شیائومی مدل ...  ",
+      "price": " 269,000     "
+    },
+    {
+      "id": 6,
+      "img": "https://www.dastresi.com/upload/filemanager/2024/10/23/battrey-xiaomi-11.jpg",
+      "alt": "test",
+      "Category": "باتری آلکالاین",
+      "titele": "باتری قلمی 10تایی شیائومی مدل Xiao...   ",
+      "price": "269,000"
+    },
+    {
+      "id": 7,
+      "img": "https://www.dastresi.com/upload/filemanager/2024/10/19/Untitled-1.jpg",
+      "alt": "test",
+      "Category": "ماوس و کیبورد و پدموس",
+      "titele": " کیبورد بلوتوثی مافی مدل Mofii Phoe...    ",
+      "discount": " 2,590,000   ",
+      "price": "   2,390,000    "
+    },
+    {
+      "id": 8,
+      "img": "https://www.dastresi.com/upload/filemanager/2024/10/02/0088-1.jpg",
+      "alt": "test",
+      "Category": "هندزفری بلوتوث دو گوش",
+      "titele": "هندزفری بلوتوثی ورزشی القایی پاورو...   ",
+      "discount": " 3,100,000   ",
+      "price": " 2,800,000 "
+    },
+    {
+      "id": 9,
+      "img": "https://www.dastresi.com/upload/filemanager/2024/09/30/Untitled-1.jpg",
+      "alt": "test",
+      "Category": "شارژر دیواری",
+      "titele": " شارژر دیواری گان 100 واتی الدینیو ...    ",
+      "discount": "  3,280,000     ",
+      "price": "  2,280,000   "
+    },
+    {
+      "id": 10,
+      "img": "https://www.dastresi.com/upload/filemanager/2024/06/30/ANKER3958-22.jpg",
+      "alt": "test",
+      "Category": "هندزفری بلوتوث دو گوش",
+      "titele": "هندزفری بلوتوثی A30i انکر مدل Anke...  ",
+      "available": "ناموجود"
+    },
+    {
+      "id": 11,
+      "img": "https://www.dastresi.com/upload/filemanager/2024/06/29/8363ANKER-11.jpg",
+      "alt": "test",
+      "Category": "انواع گجت های جذاب",
+      "titele": "  هاب تایپ سی 6 کاره انکر مدل Anker ... ",
+      "available": "ناموجود"
+    }
+  ],
+  "slider5": [
+    {
+      "id": 1,
+      "img": "https://www.dastresi.com/upload/filemanager/2022/02/24/logo-1.jpg",
+      "alt": "test"
+    },
+    {
+      "id": 2,
+      "img": "https://www.dastresi.com/upload/filemanager/2022/02/22/inoben.jpg",
+      "alt": "test"
+    },
+    {
+      "id": 3,
+      "img": "https://www.dastresi.com/upload/filemanager/2022/02/24/Untitled-159.jpg",
+      "alt": "test"
+    },
+    {
+      "id": 4,
+      "img": "https://www.dastresi.com/upload/filemanager/2022/02/26/H64c19886758b40378c31d5f46c5ae984A.jpg",
+      "alt": "test"
+    },
+    {
+      "id": 5,
+      "img": "https://www.dastresi.com/upload/filemanager/2022/03/07/logp.jpg",
+      "alt": "test"
+    },
+    {
+      "id": 6,
+      "img": "https://www.dastresi.com/upload/filemanager/2022/03/17/logo.jpg",
+      "alt": "test"
+    },
+    {
+      "id": 7,
+      "img": "https://www.dastresi.com/upload/filemanager/2024/11/21/Untitled-1.jpg",
+      "alt": "test"
+    }
+  ],
+  "slider6": [
+    {
+      "id": 1,
+      "img": "https://www.dastresi.com/upload/filemanager/2025/07/31/Why-iPhone-is-not-charging-%20dastresiArtboard%201%20copy.jpg",
+      "text": "چرا آیفون من شارژ نمی‌شود؟ راهنمای رفع مشکل",
+      "alt": "test"
+    },
+    {
+      "id": 2,
+      "img": "https://www.dastresi.com/upload/filemanager/2025/07/15/what-is-mfi-apple-dastresi-Artboard%201%20copy%203.jpg",
+      "text": "کابل MFi ناجی باتری آیفون شما یا یک حقه تبلیغات...",
+      "alt": "test"
+    },
+    {
+      "id": 3,
+      "img": "https://www.dastresi.com/upload/filemanager/2025/07/13/wireless-charging-vs-charger-dastresiArtboard%201.jpg",
+      "text": "شارژ بی‌ سیم در برابر شارژ با کابل: کدام یک برای آیفون ...",
+      "alt": "test"
+    },
+    {
+      "id": 4,
+      "img": "https://www.dastresi.com/upload/filemanager/2025/05/18/iphone-cable-charger-dastresiArtboard%201.jpg",
+      "text": "بهترین کابل شارژ برای آیفون: راهنمای کامل ...",
+      "alt": "test"
+    },
+    {
+      "id": 5,
+      "img": "https://www.dastresi.com/upload/filemanager/2025/01/25/wired-handsfree-phone-dastresi-.jpg",
+      "text": "خرید بهترین هندزفری سیمی تا ۵۰۰ تومان",
+      "alt": "test"
+    },
+    {
+      "id": 6,
+      "img": "https://www.dastresi.com/upload/filemanager/2024/12/30/best-smelling-microphone-dastresi-Artboard%201%20copy%202%20(1).jpg",
+      "text": "معرفی ۵ مدل از بهترین میکروفون بویا",
+      "alt": "test"
+    },
+    {
+      "id": 7,
+      "img": "https://www.dastresi.com/upload/filemanager/2024/12/24/Microphone-under-1-millionArtboard%201%20(1).jpg",
+      "text": "راهنمای خرید بهترین میکروفون زیر ۱ میلیون تومان",
+      "alt": "test"
+    },
+    {
+      "id": 8,
+      "img": "https://www.dastresi.com/upload/filemanager/2024/11/03/ssd-external-dastresi-Artboard%201%20copy%203.jpg",
+      "text": "بهترین هارد اکسترنال SSD: سرعت و امنیت در کنار هم!",
+      "alt": "test"
+    }
+  ],
+  "footer": [
+    { "id": 1, "text": "021-33902646" },
+    {
+      "id": 2,
+      "text": "شنبه تا چهارشنبه از ساعت 10 صبح الی ساعت 18 پنجشنبه ها از 10 صبح الی ساعت 16"
+    },
+    {
+      "id": 3,
+      "text": "تهران - میدان امام خمینی - پاساژ لباف - همکف - پلاک 3 - فروشگاه بدیع"
+    },
+    {
+      "id": 4,
+      "text": "برو بالا"
+    }
+  ],
+  "footer2": [
+    { "id": 6, "text": "دسترسی سریع" },
+    { "id": 1, "text": "باشگاه مشتریان" },
+    { "id": 2, "text": "سوالات متداول" },
+    { "id": 3, "text": "بلاگ" },
+    { "id": 4, "text": "شرایط و قوانین" },
+    { "id": 5, "text": "ارتباط ما" },
+    { "id": 7, "text": "درباره ما" }
+  ]
+}
